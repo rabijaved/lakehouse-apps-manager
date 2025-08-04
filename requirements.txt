@@ -1,0 +1,9 @@
+databricks-connect>=16.0.0
+databricks-sdk>=0.46.0
+pandas>=2.0.0
+dash>=2.18.0
+dash-bootstrap-components>=1.6.0
+dash-iconify>=0.1.2
+dash_ag_grid>=31.0.0
+dash-material-components>=2.0.0
+plotly>=5.0.0

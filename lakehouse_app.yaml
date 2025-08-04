@@ -1,0 +1,38 @@
+name: lakehouse_app_manager
+description: Databricks Lakehouse App Manager - Monitor and manage all your lakehouse apps in one place
+package_requirements:
+  - dash==2.14.0
+  - plotly==5.18.0
+  - pandas==2.0.3
+  - databricks-sdk==0.41.0
+resources:
+  instance_profile: null
+  num_cores: 2
+  memory_gb: 4
+  gpu:
+    name: null
+    num_gpus: 0
+  volumes:
+    - type: local
+      location: /tmp
+      read_only: false
+services:
+  webapp:
+    entrypoint: app:app
+    environment_vars:
+      PYTHONPATH: ${PYTHONPATH}:/app
+    read_only: false
+    port: 8050
+    routes:
+      - prefix: /
+        backend:
+          service_port: 8050
+    start_command: null
+    status_command: null
+    stop_command: null
+    url: null
+permissions:
+  - level: CAN_VIEW
+    group_name: users
+  - level: CAN_MANAGE
+    group_name: admins

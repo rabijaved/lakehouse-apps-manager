@@ -1,0 +1,107 @@
+/* Custom styles for the app */
+
+/* Sidebar styles */
+.sidebar {
+    height: 100%;
+    background-color: #f8f9fa;
+    border-right: 1px solid #dee2e6;
+}
+
+.sidebar-header {
+    padding: 20px 0;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.sidebar-link {
+    padding: 8px 16px;
+    margin: 2px 0;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.sidebar-link:hover {
+    background-color: #e9ecef;
+}
+
+.sidebar-link.active {
+    background-color: #e9ecef;
+    font-weight: bold;
+}
+
+/* Card styles */
+.card {
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+    font-weight: 600;
+}
+
+/* Button styles */
+.btn {
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+/* Table styles */
+.ag-theme-alpine {
+    --ag-header-background-color: #f8f9fa;
+    --ag-header-foreground-color: #212529;
+    --ag-header-font-weight: 600;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Logo styles */
+.logo {
+    width: 40px;
+    height: auto;
+}
+
+/* Content area */
+.content {
+    height: 100vh;
+    overflow-y: auto;
+}
+
+/* Status indicators */
+.status-indicator {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.status-running {
+    background-color: #28a745;
+}
+
+.status-stopped {
+    background-color: #dc3545;
+}
